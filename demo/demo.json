@@ -1,0 +1,162 @@
+{
+ "videos": [
+  {
+   "id": "sample-octopus",
+   "title": "Why an octopus has three hearts",
+   "text": "Two of its hearts push blood through the gills, and the third sends it around the rest of the body. That third heart stops beating when the octopus swims, which is one reason it often prefers to crawl.",
+   "img": "demo/octopus.jpg",
+   "published": "",
+   "tags": [
+    "Animals",
+    "Ocean"
+   ]
+  },
+  {
+   "id": "sample-venus",
+   "title": "The planet where a day outlasts a year",
+   "text": "Venus takes about 243 Earth days to spin once, but only about 225 to go around the Sun. It also spins backwards compared with most planets.",
+   "img": "demo/venus.jpg",
+   "published": "",
+   "tags": [
+    "Space"
+   ]
+  },
+  {
+   "id": "sample-shark",
+   "title": "Sharks are older than trees",
+   "text": "The first sharks appeared more than 400 million years ago. The earliest known trees came tens of millions of years later.",
+   "img": "demo/shark.jpg",
+   "published": "",
+   "tags": [
+    "Animals",
+    "Ocean"
+   ]
+  },
+  {
+   "id": "sample-honey",
+   "title": "Why honey almost never spoils",
+   "text": "Honey holds so little water, and is so acidic, that bacteria struggle to live in it. Kept sealed, it can last for many years.",
+   "img": "demo/honey.jpg",
+   "published": "",
+   "tags": [
+    "Food"
+   ]
+  },
+  {
+   "id": "sample-lightning",
+   "title": "Lightning is hotter than the surface of the Sun",
+   "text": "A bolt can heat the air around it to roughly 30,000 °C. The surface of the Sun is about 5,500 °C.",
+   "img": "demo/lightning.jpg",
+   "published": "",
+   "tags": [
+    "Weather"
+   ]
+  },
+  {
+   "id": "sample-eiffel",
+   "title": "The Eiffel Tower grows in summer",
+   "text": "Iron expands when it warms up. On hot days the tower can stand up to about 15 cm taller than it does in the cold.",
+   "img": "demo/eiffel.jpg",
+   "published": "",
+   "tags": [
+    "Places"
+   ]
+  },
+  {
+   "id": "sample-banana",
+   "title": "Bananas are berries, strawberries are not",
+   "text": "To a botanist, a berry grows from a single flower with one ovary. Bananas fit that rule and strawberries break it.",
+   "img": "demo/banana.jpg",
+   "published": "",
+   "tags": [
+    "Food"
+   ]
+  },
+  {
+   "id": "sample-flamingo",
+   "title": "Flamingos are born grey",
+   "text": "The pink comes from pigments in the algae and small shrimp they eat, and it builds up over the first few years.",
+   "img": "demo/flamingo.jpg",
+   "published": "",
+   "tags": [
+    "Animals"
+   ]
+  },
+  {
+   "id": "sample-antarctica",
+   "title": "The biggest desert on Earth is made of ice",
+   "text": "A desert is defined by how little rain or snow falls, not by heat. By that measure Antarctica is the largest of all.",
+   "img": "demo/antarctica.jpg",
+   "published": "",
+   "tags": [
+    "Places",
+    "Weather"
+   ]
+  },
+  {
+   "id": "sample-wombat",
+   "title": "Wombats make cube-shaped droppings",
+   "text": "Uneven stretchiness in the wall of the gut shapes the droppings into cubes, which are less likely to roll away.",
+   "img": "demo/wombat.jpg",
+   "published": "",
+   "tags": [
+    "Animals"
+   ]
+  }
+ ],
+ "top": {
+  "items": [
+   {
+    "id": "sample-eiffel",
+    "topic": "Eiffel Tower",
+    "reads": 104363
+   },
+   {
+    "id": "sample-octopus",
+    "topic": "Octopus",
+    "reads": 57712
+   },
+   {
+    "id": "sample-banana",
+    "topic": "Banana",
+    "reads": 47334
+   },
+   {
+    "id": "sample-shark",
+    "topic": "Shark",
+    "reads": 46883
+   },
+   {
+    "id": "sample-venus",
+    "topic": "Planet",
+    "reads": 34081
+   },
+   {
+    "id": "sample-flamingo",
+    "topic": "Flamingo",
+    "reads": 27848
+   },
+   {
+    "id": "sample-wombat",
+    "topic": "Wombat",
+    "reads": 25231
+   },
+   {
+    "id": "sample-honey",
+    "topic": "Honey",
+    "reads": 24368
+   },
+   {
+    "id": "sample-antarctica",
+    "topic": "Desert",
+    "reads": 20043
+   },
+   {
+    "id": "sample-lightning",
+    "topic": "Lightning",
+    "reads": 19145
+   }
+  ]
+ },
+ "credit": "Photos from Wikimedia Commons, cropped. Octopus: albert kok, CC BY-SA 3.0. Venus: Geobica, Public domain. Shark: Pterantula (Terry Goss) at en.wikipedia, CC BY 2.5. Honey: Scott Bauer, USDA ARS, Public domain. Lightning: Maxime Raynal from France, CC BY 2.0. Eiffel: Benh LIEU SONG, Public domain. Strawberry: Ivar Leidus, CC BY-SA 4.0. Flamingo: JeffreyGammon, CC BY 4.0. Penguins: Ian Duffy from UK, CC BY 2.0. Wombat: JJ Harrison, CC BY-SA 3.0."
+}

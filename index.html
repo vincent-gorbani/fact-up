@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Fact-up</title>
+<meta name="claude:search" content="Home page of Fact-up, a video blog of short facts laid out like an online magazine. Visitors browse the latest posts, open a ranked top 10 of the most looked-up facts, filter by topic, search everything and find an email contact. White and pale cyan with large photos, pill tags and big plain headlines. Also: vlog, channel website, magazine site.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Fact-up is a video blog of short facts. Watch, read and search every post.">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--ink:#08233f;--tint:#e2f5f7;--cyan:#7ee7ec;--line:#c5d5dc}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.5 "Schibsted Grotesk",Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ol{margin:0;padding:0}h1,h2,h3{font-weight:500;letter-spacing:-.015em;text-wrap:pretty;overflow-wrap:anywhere}
+a{color:inherit}ol{list-style:none}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #0b8794;outline-offset:3px}
+.in{width:min(1360px,100% - max(32px,4vw));margin-inline:auto}
+.bar{display:flex;align-items:center;gap:14px;padding-block:20px 12px}
+.name{display:flex;align-items:center;gap:12px;margin-right:auto;font-size:32px;font-weight:500;letter-spacing:-.02em;text-decoration:none}.name img{width:46px;height:auto}
+.sub,.pill{display:inline-flex;align-items:center;border:1.5px solid var(--ink);border-radius:99px;font-weight:600;text-decoration:none;background:none;cursor:pointer}
+.sub{min-height:44px;padding:0 20px;font-size:16px}.sub:hover,.pill:hover{background:var(--ink);color:#fff}
+form{position:relative}form svg{position:absolute;left:14px;top:12px;width:20px;pointer-events:none}
+input{width:260px;min-height:44px;border:1.5px solid var(--ink);border-radius:99px;background:#fff;padding:0 16px 0 42px;font-size:16px}input::placeholder{color:#4b6377}
+nav{position:sticky;top:0;z-index:5;background:#fff}
+nav .in{display:flex;gap:30px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;font-weight:600;font-size:16px;text-decoration:none;min-height:52px;display:flex;align-items:center}nav a:hover,h3 a:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+.lead{background:var(--tint);padding-block:36px 56px}
+.note{font-size:15px;margin-bottom:22px}
+.mix{display:grid;grid-template-columns:2fr 1fr 1fr;gap:44px 24px;align-items:start}
+.mix>:first-child{grid-row:1/3}
+.card{position:relative}.card h3{font-size:22px;line-height:1.25;margin-block:12px 10px}.card h3 a{text-decoration:none}
+.mix>:first-child h3{font-size:clamp(32px,3.7vw,50px);line-height:1.08;margin-block:16px 14px}
+.ph{position:relative;display:block;overflow:hidden;background:var(--ink);aspect-ratio:16/9;margin-bottom:18px}
+.ph img,.ph iframe{width:100%;height:100%;object-fit:cover;display:block;border:0;transition:transform .4s}.card:hover .ph img{transform:scale(1.03)}
+.ph.play::after{content:"";position:absolute;left:12px;bottom:12px;width:44px;height:44px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%2308233f' d='M25 19v26l22-13z'/%3E%3C/svg%3E")}
+.tags{display:flex;flex-wrap:wrap;gap:8px}.pill{font-size:14px;min-height:30px;padding:0 13px}
+.date{font-size:15px;color:#37506a}
+.sec{padding-block:clamp(44px,6vw,84px)}.sec>.in>h2,#rel h2{font-size:clamp(38px,4.8vw,60px);line-height:1.05}
+.by{margin:10px 0 30px}
+.ten{display:grid;grid-template-columns:1fr 1fr;gap:24px 40px;align-items:start}
+.ten h3{font-size:clamp(30px,3.4vw,46px);line-height:1.08;margin-block:0 10px}.ten .ph{margin-bottom:20px}
+.ten li{border-top:1.5px solid var(--ink)}.ten li:last-child{border-bottom:1.5px solid var(--ink)}
+.ten li a{display:grid;grid-template-columns:44px minmax(0,1fr) 92px;gap:12px;align-items:center;padding-block:10px;text-decoration:none;font-size:19px;line-height:1.25;font-weight:500}.ten li a:hover{background:var(--tint)}
+.ten b{font-size:30px;font-weight:500}.ten li img{width:92px;height:56px;object-fit:cover;display:block}.ten small{display:block;font-size:14px;color:#37506a;font-weight:400;margin-top:3px}
+#topics{background:var(--cyan);padding-block:44px}#topics .in{display:grid;grid-template-columns:1fr 2fr;gap:20px;align-items:center}#topics h2{font-size:clamp(28px,3vw,40px);line-height:1.1}
+#topics .pill{min-height:50px;padding:0 24px;font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:48px 24px;margin-top:34px}
+#more{margin-top:44px}
+#post .in{padding-block:36px 72px}#post h1{font-size:clamp(34px,5vw,64px);line-height:1.05;max-width:18ch;margin-block:20px 12px}
+#post .ph{margin-block:28px;max-height:78vh;width:100%}#body{font-size:21px;line-height:1.5;max-width:62ch;white-space:pre-line;overflow-wrap:anywhere;margin-bottom:26px}
+#rel{border-top:1.5px solid var(--ink);padding-top:44px;margin-top:64px}
+.about{background:var(--ink);color:#fff}.about .in{display:grid;grid-template-columns:2fr 1fr;gap:32px 48px;align-items:end;padding-block:clamp(44px,6vw,84px) 48px}
+.about h2{font-size:clamp(30px,3.8vw,50px);line-height:1.12;max-width:22ch}
+#mail{display:grid;gap:12px;justify-items:start}#mail a{font-size:22px;overflow-wrap:anywhere}.about .sub{border-color:#fff}.about .sub:hover{background:#fff;color:var(--ink)}
+footer{background:var(--ink);color:#fff}footer .in{border-top:1px solid #47617b;padding-block:24px;display:flex;flex-wrap:wrap;gap:8px 28px}
+details{flex-basis:100%;font-size:14px}summary{cursor:pointer;min-height:32px}
+[hidden]{display:none!important}
+@media(max-width:980px){.mix{grid-template-columns:1fr 1fr}.mix>:first-child{grid-column:1/-1;grid-row:auto}.ten{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.about .in,#topics .in{grid-template-columns:1fr}}
+@media(max-width:640px){.bar{flex-wrap:wrap}form{flex-basis:100%;order:3}input{width:100%}.name{font-size:28px}}
+@media(max-width:520px){.mix,.grid{grid-template-columns:1fr}.ten li a{grid-template-columns:32px minmax(0,1fr) 80px}.ten li img{width:80px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<header class="in bar" id="home"><a class="name" href="#home"><img src="logo.png" alt="" width="493" height="536">Fact-up</a>
+<form id="search" role="search"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><input id="find" type="search" placeholder="Search facts" aria-label="Search facts" autocomplete="off"></form>
+<a class="sub" data-yt href="https://www.youtube.com/@Fact-up-t7k">Subscribe</a></header>
+<nav aria-label="Main"><div class="in"><a href="#latest">Latest</a><a href="#top10" id="nav10">Top 10</a><a href="#topics" id="navt">Topics</a><a href="#contact">Email</a></div></nav>
+<main>
+<div id="front">
+<section class="lead" id="latest"><div class="in"><p class="note" id="note" hidden>These posts are samples to show the layout. Your real videos will replace them.</p>
+<div id="soon" hidden><h2 style="font-size:44px;margin-bottom:12px">The first video is on its way</h2><p style="margin-bottom:20px">Subscribe on YouTube to catch it the moment it goes up. It will show here too.</p><a class="sub" data-yt href="https://www.youtube.com/@Fact-up-t7k">Open the channel</a></div>
+<div class="mix" id="lead"></div></div></section>
+<section class="sec" id="top10" hidden><div class="in"><h2>Top 10 most looked-up facts</h2><p class="by">Ranked by how many people read about each topic on Wikipedia in the last 30 days.</p><div class="ten"><div class="card" id="first"></div><ol id="rest" start="2"></ol></div></div></section>
+<section id="topics" hidden><div class="in"><h2>Explore by topic</h2><div class="tags" id="taglist"></div></div></section>
+<section class="sec" id="older" hidden><div class="in"><h2>More facts</h2><div class="grid" id="grid"></div><button class="sub" id="more" hidden>Show more</button></div></section>
+</div>
+<section class="sec" id="found" hidden><div class="in"><h2 id="count" aria-live="polite"></h2><button class="sub" id="clear" style="margin-top:20px">Show all posts</button><div class="grid" id="hits"></div></div></section>
+<article id="post" hidden><div class="in"><div class="tags" id="ptags"></div><h1 id="ptitle"></h1><span class="date" id="pdate"></span><div id="player"></div><p id="body"></p><a class="sub" id="yt">Watch on YouTube</a><div id="rel"><h2>Keep reading</h2><div class="grid" id="next"></div></div></div></article>
+</main>
+<section class="about" id="contact"><div class="in"><h2>Fact-up turns surprising facts into short videos.</h2><div id="mail"><p>Got a question, a correction or an idea for a video? The email address will appear here soon.</p></div></div></section>
+<footer><div class="in"><span>Fact-up</span><a data-yt href="https://www.youtube.com/@Fact-up-t7k">YouTube</a><a href="#home">Back to top</a><details id="credits" hidden><summary>Sample photo credits</summary><p id="credit"></p></details></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i);
+const el=(t,p={},...kids)=>{const e=Object.assign(document.createElement(t),p);e.append(...kids);return e};
+const load=(f,no)=>fetch(f,{cache:"no-cache"}).then(r=>r.ok?r.json():no).catch(()=>no);
+const plain=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+let all=[],demo=false,shown=9,tag="";
+const pic=v=>v.img||`thumbs/${encodeURIComponent(v.id)}.jpg`;
+const link=v=>(v.short?"https://www.youtube.com/shorts/":"https://www.youtube.com/watch?v=")+encodeURIComponent(v.id);
+const when=v=>{const d=new Date(v.published);return demo?"Sample post":isNaN(d)?"":d.toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"})};
+// Topics come from the hashtags in a video's title and description.
+function tidy(v){
+  const dull=/^(shorts?|youtubeshorts?|shortsfeed|viral|trending|fyp|foryou|facts?|factup|video)$/i;
+  const found=[...`${v.title} ${v.text||""}`.matchAll(/#([\p{L}\p{N}_]+)/gu)].map(m=>m[1]).filter(t=>!dull.test(t)).map(t=>t[0].toUpperCase()+t.slice(1).toLowerCase());
+  return {...v,title:v.title.replace(/#[\p{L}\p{N}_]+/gu,"").replace(/\s+/g," ").trim()||v.title,text:(v.text||"").replace(/(\s*#[\p{L}\p{N}_]+)+\s*$/u,""),tags:v.tags||[...new Set(found)].slice(0,2)};
+}
+const pills=v=>v.tags.map(t=>pill(t));
+function pill(t){const b=el("button",{className:"pill",type:"button",textContent:t});b.addEventListener("click",()=>{tag=t;$("find").value="";home();results();scrollTo(0,0)});return b}
+const photo=v=>el("a",{className:"ph play",href:"#post-"+v.id,tabIndex:-1,ariaHidden:"true"},el("img",{src:pic(v),alt:"",loading:"lazy"}));
+const head=v=>el("h3",{},el("a",{href:"#post-"+v.id,textContent:v.title}));
+const card=v=>el("article",{className:"card"},photo(v),...(v.tags.length?[el("div",{className:"tags"},...pills(v))]:[]),head(v),el("span",{className:"date",textContent:when(v)}));
+function front(top){
+  $("lead").replaceChildren(...all.slice(0,5).map(card));
+  const old=all.slice(5);$("older").hidden=!old.length;
+  $("grid").replaceChildren(...old.slice(0,shown).map(card));$("more").hidden=old.length<=shown;
+  if(!top)return;
+  const best=top.items.map(t=>({...t,v:all.find(v=>v.id===t.id)})).filter(t=>t.v);
+  $("top10").hidden=$("nav10").hidden=best.length<3;
+  if(best.length>2){
+    const reads=t=>`${t.topic}, ${t.reads.toLocaleString("en")} reads`,a=best[0];
+    const h=head(a.v);h.firstChild.prepend("1. ");
+    $("first").replaceChildren(photo(a.v),h,el("span",{className:"date",textContent:reads(a)}));
+    $("rest").replaceChildren(...best.slice(1).map((t,i)=>el("li",{},el("a",{href:"#post-"+t.id},el("b",{textContent:i+2}),el("span",{textContent:t.v.title},el("small",{textContent:reads(t)})),el("img",{src:pic(t.v),alt:"",loading:"lazy"})))));
+  }
+  const n={};for(const v of all)for(const t of v.tags)n[t]=(n[t]||0)+1;
+  const names=Object.keys(n).sort((a,b)=>n[b]-n[a]).slice(0,12);
+  $("topics").hidden=$("navt").hidden=names.length<2;$("taglist").replaceChildren(...names.map(pill));
+}
+function results(){
+  const q=$("find").value.trim(),words=plain(q).split(/\s+/),on=!!(q||tag);
+  $("front").hidden=on;$("found").hidden=!on;if(!on)return;
+  const hit=all.filter(v=>tag?v.tags.includes(tag):words.every(w=>plain([v.title,v.text,...v.tags].join(" ")).includes(w)));
+  $("count").textContent=tag||(hit.length?`${hit.length} ${hit.length===1?"post":"posts"} for “${q}”`:`Nothing on “${q}” yet`);
+  $("hits").replaceChildren(...hit.map(card));
+}
+function home(){if(/^#post-/.test(location.hash))history.replaceState(null,"","#home");route()}
+function reset(){tag="";$("find").value="";results()}
+function route(){
+  const v=all.find(v=>"#post-"+v.id===decodeURIComponent(location.hash));
+  $("post").hidden=!v;$("player").replaceChildren();document.title=v?v.title+" | Fact-up":"Fact-up";
+  if(!v){results();return}
+  $("front").hidden=$("found").hidden=true;
+  $("ptags").replaceChildren(...pills(v));$("ptitle").textContent=v.title;$("pdate").textContent=when(v);$("body").textContent=v.text;
+  $("yt").hidden=demo;$("yt").href=link(v);
+  const img=el("img",{src:pic(v),alt:""});
+  $("player").append(!demo&&/(^|\.)fact-up\.com$|\.github\.io$/.test(location.hostname)
+    ?el("div",{className:"ph"},el("iframe",{src:"https://www.youtube-nocookie.com/embed/"+encodeURIComponent(v.id),title:v.title,allow:"encrypted-media; picture-in-picture; fullscreen",allowFullscreen:true,referrerPolicy:"strict-origin-when-cross-origin"}))
+    :demo?el("div",{className:"ph"},img):el("a",{className:"ph play",href:link(v),ariaLabel:"Watch on YouTube"},img));
+  const near=all.filter(x=>x!==v).sort((a,b)=>b.tags.some(t=>v.tags.includes(t))-a.tags.some(t=>v.tags.includes(t))).slice(0,3);
+  $("rel").hidden=!near.length;$("next").replaceChildren(...near.map(card));
+  scrollTo({top:0,behavior:"instant"});
+}
+$("find").addEventListener("input",()=>{tag="";home()});
+$("search").addEventListener("submit",e=>{e.preventDefault();home()});
+$("clear").addEventListener("click",reset);
+$("more").addEventListener("click",()=>{shown+=9;front()});
+// Menu links lead back to the front page even from a post or a search.
+document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');if(a&&!a.hash.startsWith("#post-")&&a.hash!=="#contact"){reset();$("post").hidden=true;$("front").hidden=false}});
+addEventListener("hashchange",()=>{route();if($("post").hidden)$(location.hash.slice(1))?.scrollIntoView()});
+(async()=>{
+  let [v,top]=await Promise.all([load("videos.json",[]),load("top.json",{items:[]})]);
+  if(!v.length){const d=await load("demo/demo.json",null);if(d){demo=true;v=d.videos;top=d.top;$("credits").hidden=false;$("credit").textContent=d.credit}}
+  all=v.map(tidy);$("soon").hidden=all.length>0;$("note").hidden=!demo;
+  front(top);route();
+})();
+load("site.json",{}).then(s=>{
+  if(s.channel){const c=s.channel,u=/^https:\/\//.test(c)?c:"https://www.youtube.com/"+(/^UC[\w-]{22}$/.test(c)?"channel/"+c:"@"+c.replace(/^@/,""));document.querySelectorAll("[data-yt]").forEach(a=>a.href=u)}
+  if(s.email){
+    const b=el("button",{className:"sub",textContent:"Copy address"});
+    b.addEventListener("click",()=>navigator.clipboard.writeText(s.email).then(()=>b.textContent="Copied",()=>b.textContent="Select the address to copy it"));
+    $("mail").replaceChildren(el("p",{textContent:"Got a question, a correction or an idea for a video?"}),el("a",{href:"mailto:"+s.email,textContent:s.email}),b);
+  }
+});
+}
+</script></body></html>
